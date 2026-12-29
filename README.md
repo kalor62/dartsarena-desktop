@@ -27,8 +27,8 @@ Dzięki niej Twoja tarcza Autodarts automatycznie wysyła rzuty do gier online, 
 
 | Procesor | Pobierz |
 |----------|---------|
-| **Apple Silicon** (M1/M2/M3/M4) | **[⬇️ Pobierz dla Maca z Apple Silicon](https://github.com/kalor62/dartsarena-desktop/releases/download/v0.1.24/DartsArena-Desktop-0.1.24-arm64.dmg)** |
-| **Intel** | **[⬇️ Pobierz dla Maca Intel](https://github.com/kalor62/dartsarena-desktop/releases/download/v0.1.24/DartsArena-Desktop-0.1.24.dmg)** |
+| **Apple Silicon** (M1/M2/M3/M4) | **[⬇️ Pobierz dla Maca z Apple Silicon](https://github.com/kalor62/dartsarena-desktop/releases/latest/download/DartsArena-Desktop-0.1.25-arm64.dmg)** |
+| **Intel** | **[⬇️ Pobierz dla Maca Intel](https://github.com/kalor62/dartsarena-desktop/releases/latest/download/DartsArena-Desktop-0.1.25.dmg)** |
 
 > 💡 Nie wiesz który Mac masz? Menu **Apple () → About This Mac**. Jeśli widzisz **"Apple M1/M2/M3/M4"** — Apple Silicon. Jeśli **"Intel"** — Intel.
 
